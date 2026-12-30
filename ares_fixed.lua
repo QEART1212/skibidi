@@ -1554,7 +1554,7 @@ log("╔════════════════════════
 log("║ Blox Fruits Pen Test Suite v3.5        ║")
 log("║ Enhanced & Optimized Edition           ║")
 log("╚════════════════════════════════════════╝")
--- createPasswordScreen()
+initializeUI()
 while not Config.Authenticated do
 task.wait(0.5)
 end
